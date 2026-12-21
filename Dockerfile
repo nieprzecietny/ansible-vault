@@ -14,7 +14,7 @@
 # lives in .python-version only (Dependabot's pip resolution reads it too) and
 # .github/workflows/python-bump.yml raises it when UBI 10 ships a newer one.
 
-FROM registry.access.redhat.com/ubi10/ubi:latest@sha256:9eb2c13b59afb3323196fce465fdb9a5c36234f6de3cf3c687798f16fe995184 AS builder
+FROM registry.access.redhat.com/ubi10/ubi:latest@sha256:7494c76b006644073236523ae5c1f5fb45755746848438ea614460fab0094767 AS builder
 
 COPY .python-version /tmp/.python-version
 
